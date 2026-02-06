@@ -37,6 +37,25 @@ public class questions {
 
 
     public static void q2(){
-        
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter basc salary: ");
+        double Sal=sc.nextDouble();
+        double hra;
+        double da;
+        if (Sal>=30000){
+           hra=Sal*20/100;
+           da=Sal*15/100;
+
+        }
+        else{
+            hra=Sal*10/100;
+            da=Sal*8/100;
+        }
+ 
+        double pf=Sal*12/100;
+        double netSalary=Sal+hra+da-pf;
+        System.out.println("Netsalary is: "+netSalary);
+        sc.close();
+
     }
 }
