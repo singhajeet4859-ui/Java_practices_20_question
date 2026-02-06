@@ -1,6 +1,7 @@
 import java.util.Scanner;
 public class questions {
     public static void main(String[] args){
+        q1();
 
     }
     
@@ -29,5 +30,12 @@ public class questions {
 
         System.out.println("PAYABLE Amount is: "+pay);
 
+    }
+
+
+
+
+    public static void q2(){
+        
     }
 }
