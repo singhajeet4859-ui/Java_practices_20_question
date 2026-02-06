@@ -1,8 +1,7 @@
 import java.util.Scanner;
 public class questions {
     public static void main(String[] args){
-        q1();
-
+        q3();
     }
     
     public static void q1(){
@@ -57,5 +56,31 @@ public class questions {
         System.out.println("Netsalary is: "+netSalary);
         sc.close();
 
+    }
+    public static void q3(){
+        System.out.print("Enter the number n: ");
+        Scanner in=new Scanner(System.in);
+        int n=in.nextInt();
+        if(n>0){
+            System.out.println("Number is positive");
+        }
+        else{
+            System.out.println("Number is negative");
+        }
+
+        if(n%2==0){
+            System.out.println("Number is even");
+        }
+        else{
+            System.out.println("Number is odd");
+        }
+
+
+        if((n%5==0) && (n%7==0)){
+            System.out.println("Divisible by both");
+        }
+        else{
+            System.out.println("Not divisble by both");
+        }
     }
 }
