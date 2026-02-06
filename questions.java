@@ -29,6 +29,7 @@ public class questions {
 
 
         System.out.println("PAYABLE Amount is: "+pay);
+        in.close();
 
     }
 
